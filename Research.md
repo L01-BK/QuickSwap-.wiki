@@ -1,4 +1,4 @@
-## Nội dung:
+## Nội dung
 
 Nghiên cứu nhu cầu của sinh viên về việc mượn/cho mượn đồ dùng.
 
